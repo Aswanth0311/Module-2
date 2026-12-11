@@ -27,8 +27,8 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 ---
 
 ## 🧪 Program
-Name: Dineeesh A  
-Reg no: 26015651
+Name: Aswanth K  
+Reg no: 26011473
 
 ```python
 from math import factorial
